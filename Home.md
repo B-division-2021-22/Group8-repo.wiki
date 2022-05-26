@@ -15,3 +15,27 @@ Canteen owner wants a crushing machine so that it can provide more space in Bins
 |7.|Should the machine be user friendly?|Yes|Objective|
 |8.|What other features are expected?|Alert the user after cup is crushed|Function|
 |9.|What should be the maximum cost of the machine?|Below 3000rs/-|Constraint|  
+|10.|Do you need LED display for monitoring the process?|No|Function|
+|11.|Do you want in-built disposal system?|Yes|Function|
+|12.|Do you need alert after every crush|No|Function|
+### 1.2 Basic Surveys and Requirements
+                              Table 2:Observation from a literature survey
+|slno|Observation from survey|Requirements|
+|----|-----------------------|------------|
+|1.|Weight of Machine|It should be easy to carry and transportable|
+|2.|No of Operations|The machine should work fine for atleast 8 to 10 attempts|
+|3.|Cost|Machine should be built with minimum budget|
+|4.|No of bottle to be capped|The machine should crush 10 cups per minute| 
+|5.|Materials to be used|Materials used to build,must be non toxic and light weight|
+#### 1.3 Identifying Client's Objective
+Step 1:Prepare a list of design objectives
+             
+Table 3:Objectives identified
+|slno|Objectives|
+|----|----------|
+|01|Machine should be semi automatic|
+|02|Machine should be portable|
+|03|Machune should be hygienic|
+|04|Machine should be user friendly|
+##### Problem definition version 1.1 :-
+Design a semi-automatic cup crushing machine,which is able to do accurate and hygienic crushing process,it should be portable and user-friendly.
