@@ -18,7 +18,7 @@ Canteen owner wants a crushing machine so that it can provide more space in Bins
 |10.|Do you need LED display for monitoring the process?|No|Function|
 |11.|Do you want in-built disposal system?|Yes|Function|
 |12.|Do you need alert after every crush|No|Function|
-### 1.2 Basic Surveys and Requirements
+##  1.2 Basic Surveys and Requirements
                               Table 2:Observation from a literature survey
 |slno|Observation from survey|Requirements|
 |----|-----------------------|------------|
@@ -27,15 +27,34 @@ Canteen owner wants a crushing machine so that it can provide more space in Bins
 |3.|Cost|Machine should be built with minimum budget|
 |4.|No of bottle to be capped|The machine should crush 10 cups per minute| 
 |5.|Materials to be used|Materials used to build,must be non toxic and light weight|
-#### 1.3 Identifying Client's Objective
+## 1.3 Identifying Client's Objective
 Step 1:Prepare a list of design objectives
              
-Table 3:Objectives identified
+Table 3: Objectives identified
 |slno|Objectives|
 |----|----------|
 |01|Machine should be semi automatic|
 |02|Machine should be portable|
 |03|Machune should be hygienic|
 |04|Machine should be user friendly|
-##### Problem definition version 1.1:-
+###  Problem definition version 1.1:-
  Design a semi-automatic cup crushing machine,which is able to do accurate and hygienic crushing process,it should be portable and user-friendly.
+
+##  1.4 Identify constraints
+Step 1: Prepare a list of design constraints
+|slno|Constraints|
+|----|-----------|
+|01|Machine should weigh less than 5 kg|
+|02|Dimensions 5 cubic feet|
+|03|Machine should crush at least 10 cups per minute|
+|04|Normal disposable tea cups should be crushed|
+|05|Cost of the machine should be within 3000/-|
+
+###  Problem definition version 1.2
+Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 5 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute,budget to build should not exceed Rs.3000.
+
+## 1.5 Establish Functions
+Step 1:Prepare a list of design functions
+|slno|Functions|
+|----|---------|
+|01|Crush the cup|
