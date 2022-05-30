@@ -42,6 +42,7 @@ Step 1:Prepare a list of design objectives
 
 ##  1.4 Identify constraints
 Step 1: Prepare a list of design constraints
+                             Table 4:Identified Constraints
 |slno|Constraints|
 |----|-----------|
 |01|Machine should weigh less than 5 kg|
