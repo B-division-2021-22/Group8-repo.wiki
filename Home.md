@@ -42,6 +42,7 @@ Step 1:Prepare a list of design objectives
 
 ##  1.4 Identify constraints
 Step 1: Prepare a list of design constraints
+
                              Table 4:Identified Constraints
 |slno|Constraints|
 |----|-----------|
@@ -56,6 +57,9 @@ Design a semi-automatic crushing machine, which is able to do accurate crushing,
 
 ## 1.5 Establish Functions
 Step 1:Prepare a list of design functions
+
+                               Table 5:Identified Functions
+
 |slno|Functions|
 |----|---------|
 |01|Crush the cup|
