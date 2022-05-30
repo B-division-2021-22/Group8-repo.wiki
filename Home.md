@@ -30,7 +30,7 @@ Canteen owner wants a crushing machine so that it can provide more space in Bins
 ## 1.3 Identifying Client's Objective
 Step 1:Prepare a list of design objectives
              
-Table 3: Objectives identified
+                              Table 3: Objectives identified
 |slno|Objectives|
 |----|----------|
 |01|Machine should be semi automatic|
