@@ -63,3 +63,5 @@ Step 1:Prepare a list of design functions
 |slno|Functions|
 |----|---------|
 |01|Crush the cup|
+|02|Inbuilt disposal system|
+|03|
