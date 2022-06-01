@@ -17,4 +17,9 @@
 <img src="https://user-images.githubusercontent.com/105427523/171464878-7fd99bb6-e8cb-4114-9256-56d0ee833ab3.jpeg" width=800 height=400>
 
 ### 2.4 Sub Functions Identified
+1. Placing unit
+2. Crushing unit
+3. Indicating unit
+4. Disposal unit
+
 
