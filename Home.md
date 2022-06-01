@@ -66,3 +66,6 @@ Step 1:Prepare a list of design functions
 |02|Crushing|
 |03|Indicators|
 |04|Disposal|
+
+###  Problem definition version 1.3
+Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 5 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute,budget to build should not exceed Rs.3000. The machine should indicate after the crushing is done or in case of overloading is done. After the crushing is done it should dispose the cups.
