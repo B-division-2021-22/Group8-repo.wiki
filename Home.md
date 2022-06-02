@@ -35,7 +35,7 @@ Step 1:Prepare a list of design objectives
 |----|----------|
 |01|Machine should be semi automatic|
 |02|Machine should be portable|
-|03|Machune should be hygienic|
+|03|Machine should be hygienic|
 |04|Machine should be user friendly|
 ###  Problem definition version 1.1:-
  Design a semi-automatic cup crushing machine,which is able to do accurate and hygienic crushing process,it should be portable and user-friendly.
