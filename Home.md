@@ -17,7 +17,7 @@ Canteen owner wants a crushing machine so that it can provide more space in Bins
 |9.|What should be the maximum cost of the machine?|Below 3000rs/-|Constraint|  
 |10.|Do you need LED display for monitoring the process?|No|Function|
 |11.|Do you want in-built disposal system?|Yes|Function|
-|12.|Do you need alert after every crush|No|Function|
+|12.|Do you need alert after every crush|Yes|Function|
 ##  1.2 Basic Surveys and Requirements
                               Table 2:Observation from a literature survey
 |slno|Observation from survey|Requirements|
