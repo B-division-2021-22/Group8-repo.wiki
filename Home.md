@@ -23,9 +23,9 @@ Canteen owner wants a crushing machine so that it can provide more space in Bins
 |slno|Observation from survey|Requirements|
 |----|-----------------------|------------|
 |1.|Weight of Machine|It should be easy to carry and transportable|
-|2.|No of Operations|The machine should work fine for atleast 8 to 10 attempts|
+|2.|Number of Operations|The machine should work fine for atleast 8 to 10 attempts|
 |3.|Cost|Machine should be built with minimum budget|
-|4.|No of bottle to be capped|The machine should crush 10 cups per minute| 
+|4.|Number of bottle to be capped|The machine should crush 10 cups per minute| 
 |5.|Materials to be used|Materials used to build,must be non toxic and light weight|
 ## 1.3 Identifying Client's Objective
 Step 1:Prepare a list of design objectives
@@ -47,13 +47,13 @@ Step 1: Prepare a list of design constraints
 |slno|Constraints|
 |----|-----------|
 |01|Machine should weigh less than 5 kg|
-|02|Dimensions 5 cubic feet|
+|02|Dimensions 1.5 cubic feet|
 |03|Machine should crush at least 10 cups per minute|
 |04|Normal disposable tea cups should be crushed|
 |05|Cost of the machine should be within 3000/-|
 
 ###  Problem definition version 1.2
-Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 5 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute,budget to build should not exceed Rs.3000.
+Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 1.5 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute,budget to build should not exceed Rs.3000.
 
 ## 1.5 Establish Functions
 Step 1:Prepare a list of design functions
@@ -68,4 +68,4 @@ Step 1:Prepare a list of design functions
 |04|Disposal|
 
 ###  Problem definition version 1.3
-Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 5 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute,budget to build should not exceed Rs.3000. The machine should indicate after the crushing is done or in case of overloading is done. After the crushing is done it should dispose the cups.
+Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 1.5 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute,budget to build should not exceed Rs.3000. The machine should indicate after the crushing is done or in case of overloading is done. After the crushing is done it should dispose the cups.
