@@ -1,6 +1,6 @@
 # Concept evaluation and Selected Design
 
-### Pugh chart
+### 3.1 Pugh chart
 |DESIGN OBJECTIVE |WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |-----------------|-------|--------|--------|--------|--------|
 |SAFETY|8|++|DATUM|+|-|
@@ -12,7 +12,7 @@
 |SCORES(-)||-7|0|-17|-20|
 |TOTAL||32|0|-2|-8|
 
-## JUSTIFICATION FOR SCORE GIVEN
+## 3.2 JUSTIFICATION FOR SCORE GIVEN
 |DESIGN NO.|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORES|
 |----------|----------|---------------|------------------------|
 |1.|SAFETY|16||
@@ -37,7 +37,7 @@
 ||COST|-7||
 
 
-## SELECTED DESIGN
+## 3.3 SELECTED DESIGN
 
 
  
