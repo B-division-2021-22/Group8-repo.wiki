@@ -1,4 +1,4 @@
-# 3 Concept evaluation and Selected Design
+# Concept evaluation and Selected Design
 
 ### Pugh chart
 |DESIGN OBJECTIVE |WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
