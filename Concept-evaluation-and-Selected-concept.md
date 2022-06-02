@@ -17,6 +17,7 @@
 |----------|----------|---------------|------------------------|
 |1.|SAFETY|||
 ||EASE OF USE|||
+||PORTABILITY|||
 ||USE OF SATANDARD PARTS|||
 ||COST|||
 |2.|SAFETY|||
