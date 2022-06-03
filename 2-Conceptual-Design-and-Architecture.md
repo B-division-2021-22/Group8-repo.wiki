@@ -7,7 +7,7 @@
 |2|Start indication|
 |3|Pressure application|
 |4|Crushing method|
-|5|Collection in dispense|
+|5|Collection in dispenser|
 |6|Indicate crushing|
 |7|Indicate overloading|
 ### 2.2 Function tree 
