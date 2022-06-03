@@ -11,7 +11,7 @@ Canteen owner wants a crushing machine so that it can provide more space in Bins
 |3.|What should be the weight of the machine?|Less than 5kg|Constraint|
 |4.|What should be the size of the machine?|Dimensions:1.5ftX1.5ftX1.5ft|Constraint|
 |5.|How many cups it should crush per minute?|At least 10 cups|Constraint|
-|6.|What should be the size of the cups to be crushed?|Normal disposable tea cups|Constraint|
+|6.|What should be the size of the cups to be crushed?|Normal disposable Juice cups|Constraint|
 |7.|Should the machine be user friendly?|Yes|Objective|
 |8.|What other features are expected?|Alert the user after cup is crushed|Function|
 |9.|What should be the maximum cost of the machine?|Below 3000rs/-|Constraint|  
@@ -47,7 +47,7 @@ Step 1: Prepare a list of design constraints
 |slno|Constraints|
 |----|-----------|
 |01|Machine should weigh less than 5 kg|
-|02|Dimensions 1.5 cubic feet|
+|02|Dimensions 1.5x1.5x1.5 cubic feet|
 |03|Machine should crush at least 10 cups per minute|
 |04|Normal disposable tea cups should be crushed|
 |05|Cost of the machine should be within 3000/-|
@@ -68,4 +68,4 @@ Step 1:Prepare a list of design functions
 |04|Disposal|
 
 ###  Problem definition version 1.3
-Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 1.5 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute,budget to build should not exceed Rs.3000. The machine should indicate after the crushing is done or in case of overloading is done. After the crushing is done it should dispose the cups.
+Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly. Machine should not exceed the volume of 3.375 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute, budget to build should not exceed Rs.3000. The machine should indicate after the crushing is done or in case of overloading. After the crushing is done it should dispose the cups.
