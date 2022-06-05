@@ -11,15 +11,23 @@
 |6|Indicate crushing|
 |7|Indicate overloading|
 ### 2.2 Function tree 
-<img src="C:\Users\Dell\Pictures\Screenshots\Screenshot (1).png" width=800 height=400> 
+<img src="https://user-images.githubusercontent.com/105427547/172037664-1da01d1a-83f0-4ad6-b41f-2e777a5605fd.png"
+ width=800 height=400> 
 
 ### 2.3 Functional Clustering
-<img src="https://user-images.githubusercontent.com/105427523/171464878-7fd99bb6-e8cb-4114-9256-56d0ee833ab3.jpeg" width=800 height=400>
+<img src="https://user-images.githubusercontent.com/105427547/172038010-d4b673cc-6d0b-4f21-87b2-2fa838d0649f.jpeg" width=800 height=400>
 
 ### 2.4 Sub Functions Identified
 1. Placing unit
 2. Crushing unit
 3. Indicating unit
 4. Disposal unit
+
+### 2.5 Establishing means-Morphological chart
+<img src="https://user-images.githubusercontent.com/105427547/172040104-c213d0dc-629b-4d7b-819f-6cda434927c7.png" width=800 height=500>
+
+## 2.6 Concept Selection
+### 2.6.1 Concept 1
+
 
 
