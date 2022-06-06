@@ -25,12 +25,12 @@
 ||PORTABILITY|DATUM|It is bigger and heavy because of components such as stepper motor and mechanical arm|
 ||USE OF STANDARD PARTS|DATUM|Components are not used effectively as compared to other designs|
 ||COST|DATUM|Here the cost is high because of sensors and Bluetooth|
-|3.|SAFETY|+||
-||EASE OF USE|-||
-||PORTABILITY|-||
-||USE OF STANDARD PARTS|-||
-||COST|+||
-|4.|SAFETY|-||
+|3.|SAFETY|+|It is safe for use|
+||EASE OF USE|-|It is not easy to use as compared to the selected design|
+||PORTABILITY|-|It is big compared to the selected design because of components like mechanical arm|
+||USE OF STANDARD PARTS|-|Components are not used to their full extent|
+||COST|+|Components used in this design fit in the cost given by the user|
+|4.|SAFETY|-|It is less safe to use as compared to the selected design|
 ||EASE OF USE|+||
 ||PORTABILITY|-||
 ||USE OF STANDARD PARTS|+||
