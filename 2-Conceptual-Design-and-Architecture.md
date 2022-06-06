@@ -15,7 +15,7 @@
  width=800 height=400> 
 
 ### 2.3 Functional Clustering
-<img src="https://user-images.githubusercontent.com/105427547/172053054-2cdd2f98-244e-4a93-9bd9-0ae3f7d872aa.jpeg" width=800 height=400>
+<img src="https://user-images.githubusercontent.com/105427547/172196745-8aba6227-b7ca-4e36-b76e-60946e9dc0cd.jpeg" width=800 height=400>
 
 ### 2.4 Sub Functions Identified
 1. Placing unit
