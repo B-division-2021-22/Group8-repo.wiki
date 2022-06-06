@@ -16,15 +16,15 @@
 |DESIGN NO.|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORES|
 |----------|----------|---------------|------------------------|
 |1.|SAFETY|++||
-||EASE OF USE|++||
-||PORTABILITY|+||
-||USE OF SATANDARD PARTS|+||
-||COST|-||
-|2.|SAFETY|DATUM||
-||EASE OF USE|DATUM||
-||PORTABILITY|DATUM||
-||USE OF STANDARD PARTS|DATUM||
-||COST|DATUM||
+||EASE OF USE|++|No manual work is needed other than placing the cup|
+||PORTABILITY|+|It is small in size compared to other designs |
+||USE OF SATANDARD PARTS|+|Use of parts such as Motor and Buttons|
+||COST|-|Cost is little high for accurate crushing of cups as demanded by the user |
+|2.|SAFETY|DATUM|It is not much safe as compared to the other designs|
+||EASE OF USE|DATUM|It is not easy to use as compared to the selected design|
+||PORTABILITY|DATUM|It is bigger and heavy because of components such as stepper motor and mechanical arm|
+||USE OF STANDARD PARTS|DATUM|Components are not used effectively as compared to other designs|
+||COST|DATUM|Here the cost is high because of sensors and Bluetooth|
 |3.|SAFETY|+||
 ||EASE OF USE|-||
 ||PORTABILITY|-||
