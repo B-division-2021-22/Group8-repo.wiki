@@ -5,19 +5,19 @@
 |-----------------|-------|--------|--------|--------|--------|
 |SAFETY|6|++|DATUM|+|-|
 |EASE OF USE|8|++|DATUM|-|+|
-|PORTABILITY|7|+|DATUM|-|-|
+|PORTABILITY|7|0|DATUM|-|-|
 |USE OF STANDARD PARTS|6|+|DATUM|-|+|
 |COST|6|-|DATUM|+|-|
-|SCORES(+)||41|0|12|14|
+|SCORES(+)||34|0|12|14|
 |SCORES(-)||-6|0|-21|-19|
-|TOTAL||35|0|-9|-5|
+|TOTAL||28|0|-9|-5|
 
 ## 3.2 JUSTIFICATION FOR SCORE GIVEN
 |DESIGN NO.|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORES|
 |----------|----------|---------------|------------------------|
 |1.|SAFETY|++||
 ||EASE OF USE|++|No manual work is needed other than placing the cup|
-||PORTABILITY|+|It is small in size compared to other designs |
+||PORTABILITY|0|It is similar in size compared to datum |
 ||USE OF SATANDARD PARTS|+|Use of parts such as Motor and Buttons|
 ||COST|-|Cost is little high for accurate crushing of cups as demanded by the user |
 |2.|SAFETY|DATUM|It is not much safe as compared to the other designs|
