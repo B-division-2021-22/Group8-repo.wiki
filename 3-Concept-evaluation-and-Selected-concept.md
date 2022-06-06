@@ -31,10 +31,10 @@
 ||USE OF STANDARD PARTS|-|Components are not used to their full extent|
 ||COST|+|Components used in this design fit in the cost given by the user|
 |4.|SAFETY|-|It is less safe to use as compared to the selected design|
-||EASE OF USE|+||
+||EASE OF USE|+|It is easy to use as it has conveyer belt|
 ||PORTABILITY|-||
-||USE OF STANDARD PARTS|+||
-||COST|-||
+||USE OF STANDARD PARTS|+|Here the parts such as conveyer belt and stepper motor are used to their full extent|
+||COST|-|Cost is more compared to the selected design|
 
 
 ## 3.3 SELECTED DESIGN
