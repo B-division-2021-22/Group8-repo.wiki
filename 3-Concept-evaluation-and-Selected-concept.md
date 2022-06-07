@@ -38,6 +38,8 @@
 
 
 ## 3.3 SELECTED DESIGN
+<img src="https://user-images.githubusercontent.com/105427822/172285436-d0666e3a-d0e8-4b19-b0da-930e149fac49.jpeg" width=600 height=500>
+
 
 
  
