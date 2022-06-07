@@ -50,7 +50,7 @@ Step 1: Prepare a list of design constraints
 |02|Dimensions 1.5x1.5x1.5 cubic feet|
 |03|Machine should crush at least 10 cups per minute|
 |04|Normal disposable tea cups and juice cups should be crushed|
-|05|Cost of the machine should be within 3000/-|
+|05|Cost of the machine should be within Rs.3000|
 
 ###  Problem definition version 1.2
 Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 1.5 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute,budget to build should not exceed Rs.3000.
@@ -62,10 +62,9 @@ Step 1:Prepare a list of design functions
 
 |slno|Functions|
 |----|---------|
-|01|Place the cup|
-|02|Crushing|
-|03|Indicators|
-|04|Disposal|
+|01|Crushing|
+|02|Indicators|
+|03|Disposal|
 
 ###  Problem definition version 1.3
 Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly. Machine should not exceed the volume of 3.375 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute, budget to build should not exceed Rs.3000. The machine should indicate after the crushing is done or in case of overloading. After the crushing is done it should dispose the cups.
