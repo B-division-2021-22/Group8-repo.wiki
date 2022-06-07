@@ -25,7 +25,7 @@ Canteen owner wants a crushing machine so that it can provide more space in Bins
 |1.|Weight of Machine|It should be easy to carry and transportable|
 |2.|Number of Operations|The machine should work fine for atleast 8 to 10 attempts|
 |3.|Cost|Machine should be built with minimum budget|
-|4.|Number of bottle to be capped|The machine should crush 10 cups per minute| 
+|4.|Number of cups to be crushed|The machine should crush 10 cups per minute| 
 |5.|Materials to be used|Materials used to build,must be non toxic and light weight|
 ## 1.3 Identifying Client's Objective
 Step 1:Prepare a list of design objectives
