@@ -52,7 +52,7 @@ Step 1: Prepare a list of design constraints
 |05|Cost of the machine should be within Rs.3000|
 
 ### 1.4.1 Problem definition version 1.2
-Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 1.5 cubic feet and it should weigh less than 5 kg, it should be able to crush 10 cups per minute,budget to build should not exceed Rs.3000.
+Design a semi-automatic crushing machine, which is able to do accurate crushing, it should be portable and user-friendly.Machine should not exceed the volume of 1.5 cubic feet and it should weigh less than 5 kg, it should be able to crush at least 10 cups per minute,budget to build should not exceed Rs.3000.
 
 ## 1.5 Establish Functions
 Step 1:Prepare a list of design functions
