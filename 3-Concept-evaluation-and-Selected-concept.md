@@ -32,7 +32,7 @@
 ||COST|+|Components used in this design fit in the cost given by the user|
 |4.|SAFETY|-|It is less safe to use as compared to the selected design|
 ||EASE OF USE|+|It is easy to use as it has conveyer belt|
-||PORTABILITY|-||
+||PORTABILITY|-|It is bigger in size compared to other designs|
 ||USE OF STANDARD PARTS|+|Here the parts such as conveyer belt and stepper motor are used to their full extent|
 ||COST|-|Cost is more compared to the selected design|
 
