@@ -17,6 +17,7 @@
 ### 2.3 Functional Clustering
 <img src="https://user-images.githubusercontent.com/105427547/172196745-8aba6227-b7ca-4e36-b76e-60946e9dc0cd.jpeg" width=800 height=400>
 
+
 ### 2.4 Sub Functions Identified
 1. Placing unit
 2. Crushing unit
@@ -35,6 +36,10 @@
 
 ### Concept 3
 <img src="https://user-images.githubusercontent.com/105427547/172282609-f6abb3a4-8934-45a9-b204-0cce295949e5.jpeg" width=600 height=500>
+
+### Concept 4
+<img src="https://user-images.githubusercontent.com/105427822/172284937-5e93998e-ca6d-48db-bd5c-7885843f19b1.jpeg" width=600 height=500>
+
 
 
 
