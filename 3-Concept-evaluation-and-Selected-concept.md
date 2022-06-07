@@ -15,7 +15,7 @@
 ## 3.2 JUSTIFICATION FOR SCORE GIVEN
 |DESIGN NO.|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORES|
 |----------|----------|---------------|------------------------|
-|1.|SAFETY|++||
+|1.|SAFETY|++|It is safe compared to other design|
 ||EASE OF USE|++|No manual work is needed other than placing the cup|
 ||PORTABILITY|0|It is similar in size compared to datum |
 ||USE OF SATANDARD PARTS|+|Use of parts such as Motor and Buttons|
