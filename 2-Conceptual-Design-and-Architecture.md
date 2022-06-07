@@ -28,6 +28,15 @@
 
 ## 2.6 Concept Selection
 ### 2.6.1 Concept 1
+<img src="https://user-images.githubusercontent.com/105427547/172282185-1e720f8d-0bd0-4f01-8dcd-944bfdbefa93.png" width=600 height=500>
+
+### Concept 2
+<img src="https://user-images.githubusercontent.com/105427547/172282332-c00b09c4-2760-4030-a2f6-6354ca296b71.jpeg" width=600 height=500>
+
+### Concept 3
+<img src="https://user-images.githubusercontent.com/105427547/172282609-f6abb3a4-8934-45a9-b204-0cce295949e5.jpeg" width=600 height=500>
+
+
 
 
 
