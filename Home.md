@@ -49,7 +49,7 @@ Step 1: Prepare a list of design constraints
 |01|Machine should weigh less than 5 kg|
 |02|Dimensions 1.5x1.5x1.5 cubic feet|
 |03|Machine should crush at least 10 cups per minute|
-|04|Normal disposable tea cups should be crushed|
+|04|Normal disposable tea cups and juice cups should be crushed|
 |05|Cost of the machine should be within 3000/-|
 
 ###  Problem definition version 1.2
