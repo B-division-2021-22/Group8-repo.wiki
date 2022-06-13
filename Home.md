@@ -62,7 +62,7 @@ Step 1:Prepare a list of design functions
 |slno|Functions|
 |----|---------|
 |01|Crushing|
-|02|Indicators|
+|02|Indication|
 |03|Disposal|
 
 ### 1.5.1  Problem definition version 1.3
