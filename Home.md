@@ -26,7 +26,7 @@ Canteen owner wants a crushing machine so that it can provide more space in Bins
 |2.|Number of Operations|The machine should work fine for atleast 8 to 10 attempts|
 |3.|Cost|Machine should be built with minimum budget|
 |4.|Number of cups to be crushed|The machine should crush 10 cups per minute| 
-|5.|Materials to be used|Materials used to build,must be non toxic and light weight|
+|5.|Materials to be used|Materials used to build must be and light weight|
 ## 1.3 Identifying Client's Objective
 Step 1:Prepare a list of design objectives
              
@@ -37,7 +37,7 @@ Step 1:Prepare a list of design objectives
 |02|Machine should be portable|
 |03|Machine should be user friendly|
 ### 1.3.1  Problem definition version 1.1:-
- Design a semi-automatic cup crushing machine,which is able to do accurate and hygienic crushing process,it should be portable and user-friendly.
+ Design a semi-automatic cup crushing machine,which is able to do accurate crushing process,it should be portable and user-friendly.
 
 ##  1.4 Identify constraints
 Step 1: Prepare a list of design constraints
