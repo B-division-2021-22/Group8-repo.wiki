@@ -15,14 +15,14 @@
 ## 3.2 JUSTIFICATION FOR SCORE GIVEN
 |DESIGN NO.|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR SCORES|
 |----------|----------|---------------|------------------------|
-|1.|SAFETY|++|It is safer compared to other design|
-||EASE OF USE|++|No manual work is needed other than placing the cup|
+|1.|SAFETY|++|It is safer compared to other designs|
+||EASE OF USE|++|No manual work is required other than placing the cup|
 ||PORTABILITY|0|It is similar in size compared to datum |
-||USE OF SATANDARD PARTS|+|Use of parts such as Motor and Buttons|
-||COST|-|Cost is little high for accurate crushing of cups as demanded by the user |
-|2.|SAFETY|DATUM|It is not much safe as compared to the other designs|
+||USE OF SATANDARD PARTS|+|Usage of parts such as motor and buttons|
+||COST|-|Cost is higher for accurate crushing of cups as demanded by the user |
+|2.|SAFETY|DATUM|It is not as secure as compared to the other designs|
 ||EASE OF USE|DATUM|It is not easy to use as compared to the selected design|
-||PORTABILITY|DATUM|It is bigger and heavy because of components such as stepper motor and mechanical arm|
+||PORTABILITY|DATUM|It is much bigger and heavier because of components such as stepper motor and mechanical arm|
 ||USE OF STANDARD PARTS|DATUM|Components are not used effectively as compared to other designs|
 ||COST|DATUM|Here the cost is high because of sensors and Bluetooth|
 |3.|SAFETY|+|It is safe for use|
