@@ -33,14 +33,13 @@
 " width=600 height=500>
 
 ### Concept 2
-<img src="https://user-images.githubusercontent.com/105427822/172285776-87d87587-f5b8-4c31-a676-d6a65d50f8f9.jpeg" width=600 height=500>
+<img src="" width=600 height=500>
 
 ### Concept 3
-<img src="https://user-images.githubusercontent.com/105427822/172285604-f8564a86-8e7d-4137-9338-2afb7e8896ab.jpeg
-" width=600 height=500>
+<img src="" width=600 height=500>
 
 ### Concept 4
-<img src="https://user-images.githubusercontent.com/105427822/172284937-5e93998e-ca6d-48db-bd5c-7885843f19b1.jpeg" width=600 height=500>
+<img src="" width=600 height=500>
 
 
 
