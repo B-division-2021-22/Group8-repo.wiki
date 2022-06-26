@@ -25,7 +25,7 @@
 4. Disposal unit
 
 ### 2.5 Establishing means-Morphological chart
-<img src="https://user-images.githubusercontent.com/105427547/173483718-c67d7f35-9d46-4a39-9d1f-82db043c6a82.png" width=800 height=500>
+<img src="https://user-images.githubusercontent.com/105427547/175822811-43a0b91e-92a6-4300-b543-d39fb226a5cb.png" width=800 height=500>
 
 ## 2.6 Concept Selection
 ### 2.6.1 Concept 1
@@ -36,7 +36,7 @@
 <img src="" width=600 height=500>
 
 ### Concept 3
-<img src="" width=600 height=500>
+<img src="https://user-images.githubusercontent.com/105427547/175822880-443e2c6b-93b8-48ba-8dc8-e165c3397691.jpeg" width=600 height=500>
 
 ### Concept 4
 <img src="" width=600 height=500>
