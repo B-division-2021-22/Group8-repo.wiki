@@ -1,58 +1,58 @@
-# Calculation
+# Calculations
 
-### Volume of circular disc(plywood):                                                                            
+### Volume of Circular Disc (Plywood):                                                                            
 
-V=π*(7.5cm)^2*0.4cm
-
-
-V=70.65cm^3
+V = π*(7.5cm)^2*0.4cm
 
 
-m= ρ * V=(1.38g/cm^3)*(70.65cm^3)
+V = 70.65cm^3
 
 
-m=97.497g
+m = ρ*V = (1.38g/cm^3)*(70.65cm^3)
 
 
-### Volume of nylon rod:
+m = 97.497g
 
 
-V=π*(1cm)^2*17cm
+### Volume of Nylon rod:
 
 
-V=53.38cm^3
-
-m= ρ*V=(1.14g/cm^3)*53.38
-
-m=60.85cm^3
-
-### Volume of crusher(wood):
+V = π*(1cm)^2*17cm
 
 
-V=π*(4cm)^2*3cm
+V = 53.38cm^3
+
+m = ρ*V = (1.14g/cm^3)*53.38
+
+m = 60.85cm^3
+
+### Volume of Crusher (Wood):
 
 
-V=150.72cm^3
+V = π*(4cm)^2*3cm
 
 
-m=ρ*V=(1.38g/cm^3)*(150.72cm^3)
+V = 150.72cm^3
 
 
-m=207.99g
+m = ρ*V = (1.38g/cm^3)*(150.72cm^3)
 
 
-### Volume of support:
-
-V=0.2cm*20cm*10cm
+m = 207.99g
 
 
-V=68cm^3
+### Volume of Support:
+
+V = 0.2cm*20cm*10cm
 
 
-m=ρ*V=(1.4g/cm^3)*(68cm^3)
+V = 68cm^3
 
 
-m=95.2g
+m = ρ*V = (1.4g/cm^3)*(68cm^3)
+
+
+m = 95.2g
 
 
 
@@ -60,19 +60,19 @@ m=95.2g
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-M=461.537g
+M = 461.537g
 
 
-F=μ*Mg
+F = μ*Mg
 
 
-=0.5*0.46537Kg=0.232Kg
+= 0.5*0.46537Kg = 0.232Kg
 
 
-T=0.233*7.5cm*1.5
+T = 0.233*7.5cm*1.5
 
 
-T=2.62Kg-cm
+T = 2.62Kg-cm
 
 
 
