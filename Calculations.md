@@ -2,7 +2,7 @@
 
 ### Volume of circular disc(plywood):                                                                            
 
-V=pi*(7.5cm)^2*0.4cm
+V=π*(7.5cm)^2*0.4cm
 
 
 V=70.65cm^3
@@ -17,7 +17,7 @@ m=97.497g
 ### Volume of nylon rod:
 
 
-V=pi*(1cm)^2*17cm
+V=π*(1cm)^2*17cm
 
 
 V=53.38cm^3
@@ -29,7 +29,7 @@ m=60.85cm^3
 ### Volume of crusher(wood):
 
 
-V=pi*(4cm)^2*3cm
+V=π*(4cm)^2*3cm
 
 
 V=150.72cm^3
