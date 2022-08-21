@@ -1,4 +1,4 @@
-# Sizing of the Components
+# Calculations
 
 ## Arduino
 : 200mA at 5v
