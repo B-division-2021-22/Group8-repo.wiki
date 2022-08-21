@@ -36,7 +36,7 @@
 <img src="https://user-images.githubusercontent.com/105427822/182810628-0c7d515e-c432-4878-816d-bdc64ea670fe.jpeg" width=600 height=500>
 
 ### Concept 3
-<img src="https://user-images.githubusercontent.com/105427547/175822880-443e2c6b-93b8-48ba-8dc8-e165c3397691.jpeg" width=600 height=500>
+<img src="https://user-images.githubusercontent.com/105427547/185798942-ef9303d1-3f4a-4d5c-a0b7-41851a2f6f06.jpeg" width=600 height=500>
 
 ### Concept 4
 <img src="https://user-images.githubusercontent.com/105427547/175823182-075acdb3-097b-47e9-b0f5-cb09289fb554.jpeg" width=600 height=500>
