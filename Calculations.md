@@ -1,5 +1,6 @@
 # Calculations
 
+## Total Load
 ### Volume of Circular Disc (Plywood):                                                                            
 
 V = π*(7.5cm)^2*0.4cm
@@ -73,6 +74,8 @@ T = 0.233*7.5cm*1.5
 
 
 T = 2.62Kg-cm
+
+## 30 rpm motor is required
 
 
 
