@@ -95,9 +95,16 @@ T = 2.62Kg-cm
 
 ## Power Calculation 
 
-: DC geared motor -> 300mA at 12V
+: DC geared motor -> 300mA at 12V  
+
+
+
 : 300mA*1 x 1.5(FOS)
+
+
 : = 450 mA at 12V
+
+
     ~ 0.5A at 12V
 
 
