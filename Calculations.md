@@ -16,9 +16,6 @@
 =0.45 A at 5v
 
 
-### Adapter required = 0.5 A at 5V
-
-
 ## Total Load
 ### Volume of Circular Disc (Plywood):                                                                            
 
@@ -100,7 +97,8 @@ T = 2.62Kg-cm
 
 : DC geared motor -> 300mA at 12V
 : 300mA*1 x 1.5(FOS)
-: = 
+: = 450 mA at 12V
+    ~ 0.5A at 12V
 
 
 
