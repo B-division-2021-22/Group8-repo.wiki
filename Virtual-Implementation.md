@@ -1,25 +1,25 @@
 # Virtual Implementation (3D Modeling)
 
 
-## Here are some pictures that virtually represents our project:
+## Here are some pictures that virtually represent our project:
 
 
-### Picture 1:
+### 3D model of placing unit
 
 
-<img src="https://user-images.githubusercontent.com/105427822/182812870-fc2cd587-556f-4fb5-ba15-59092575717f.jpeg" width=800 height=500>
+<img src="https://user-images.githubusercontent.com/105427547/185853916-196963cd-5283-4d45-9532-2348292a572d.png" width=800 height=500>
 
 
-### Picture 2:
+### 3D model of crushing unit
 
 
-<img src="https://user-images.githubusercontent.com/105427822/182813473-1c173ab2-3527-4ee5-8168-2f2cdc6fca45.jpeg" width=800 height=500>
+<img src="https://user-images.githubusercontent.com/105427547/185853967-55a7419a-c5b9-442a-a431-61da3950bda4.png" width=800 height=500>
 
 
-### Picture 3
+### 3D model of entire system
 
 
-<img src="https://user-images.githubusercontent.com/105427822/182814363-02d5c5df-29ff-4550-8914-e19f3be8d019.jpeg" width=800 height=500>
+<img src="https://user-images.githubusercontent.com/105427547/185854045-116f88fc-5c81-426d-a8fd-adff6b5cff01.png" width=800 height=500>
 
 
 
